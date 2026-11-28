@@ -1,0 +1,126 @@
+PART 1: branches of a mature colony at 400k (paired with NI up to the fork)
+
+=== stat: seeds [150, 151, 152, 153, 154, 155]
+  NI       rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.579 0.581 0.584 0.582 0.579 0.579 0.583 0.584 0.583 0.579 0.582 0.582
+  C0       rate 0.00/task*100 | 0.355 0.488 0.537 0.564 0.579 0.585 0.587 0.586 0.583 0.574 0.568 0.560 0.554 0.556 0.555 0.560
+  T100x3   rate 0.03/task*100 | 0.355 0.488 0.537 0.564 0.553 0.528 0.526 0.524 0.523 0.521 0.521 0.519 0.519 0.522 0.517 0.517
+  T100x9   rate 0.09/task*100 | 0.355 0.488 0.537 0.564 0.552 0.541 0.541 0.538 0.536 0.536 0.537 0.539 0.536 0.539 0.537 0.541
+  T367x33  rate 0.09/task*100 | 0.355 0.488 0.537 0.564 0.577 0.579 0.582 0.582 0.586 0.585 0.584 0.586 0.585 0.580 0.579 0.584
+  T27x9    rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.551 0.535 0.536 0.537 0.532 0.529 0.528 0.529 0.531 0.530 0.528 0.530
+  T300x99  rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.585 0.585 0.584 0.589 0.589 0.588 0.589 0.590 0.586 0.588 0.588 0.585
+  T50x33   rate 0.66/task*100 | 0.355 0.488 0.537 0.564 0.572 0.580 0.583 0.584 0.583 0.582 0.583 0.584 0.583 0.583 0.581 0.582
+  C0 - NI on main: -0.0253 sd 0.0340 se 0.0139 t -1.8 wins 2/6 t>=2.5=False 2sd=False
+  C0 - NI on 0.4-1.6M: -0.0108 sd 0.0231 se 0.0094 t -1.1 wins 2/6 t>=2.5=False 2sd=False
+  T100x3 - NI on main: -0.0631 sd 0.0058 se 0.0024 t -26.8 wins 0/6 t>=2.5=True 2sd=True
+  T100x3 - NI on 0.4-1.6M: -0.0573 sd 0.0073 se 0.0030 t -19.2 wins 0/6 t>=2.5=True 2sd=True
+  T100x9 - NI on main: -0.0435 sd 0.0044 se 0.0018 t -24.5 wins 0/6 t>=2.5=True 2sd=True
+  T100x9 - NI on 0.4-1.6M: -0.0420 sd 0.0085 se 0.0035 t -12.1 wins 0/6 t>=2.5=True 2sd=True
+  T367x33 - NI on main: +0.0006 sd 0.0023 se 0.0009 t 0.6 wins 3/6 t>=2.5=False 2sd=False
+  T367x33 - NI on 0.4-1.6M: +0.0011 sd 0.0028 se 0.0011 t 1.0 wins 3/6 t>=2.5=False 2sd=False
+  T27x9 - NI on main: -0.0515 sd 0.0059 se 0.0024 t -21.4 wins 0/6 t>=2.5=True 2sd=True
+  T27x9 - NI on 0.4-1.6M: -0.0484 sd 0.0073 se 0.0030 t -16.2 wins 0/6 t>=2.5=True 2sd=True
+  T300x99 - NI on main: +0.0054 sd 0.0037 se 0.0015 t 3.6 wins 6/6 t>=2.5=True 2sd=False
+  T300x99 - NI on 0.4-1.6M: +0.0058 sd 0.0043 se 0.0018 t 3.3 wins 6/6 t>=2.5=True 2sd=False
+  T50x33 - NI on main: +0.0011 sd 0.0018 se 0.0007 t 1.6 wins 5/6 t>=2.5=False 2sd=False
+  T50x33 - NI on 0.4-1.6M: +0.0005 sd 0.0033 se 0.0013 t 0.3 wins 2/6 t>=2.5=False 2sd=False
+  T27x9 - T100x9 on main: -0.0080 sd 0.0038 se 0.0016 t -5.2 wins 0/6 t>=2.5=True 2sd=True
+  T367x33 - T100x9 on main: +0.0440 sd 0.0057 se 0.0023 t 18.9 wins 6/6 t>=2.5=True 2sd=True
+  T367x33 - C0 on main: +0.0259 sd 0.0358 se 0.0146 t 1.8 wins 4/6 t>=2.5=False 2sd=False
+  T100x9 - C0 on main: -0.0182 sd 0.0306 se 0.0125 t -1.5 wins 2/6 t>=2.5=False 2sd=False
+  T100x3 - C0 on main: -0.0378 sd 0.0289 se 0.0118 t -3.2 wins 0/6 t>=2.5=True 2sd=False
+  T27x9 - T300x99 on main: -0.0569 sd 0.0085 se 0.0035 t -16.3 wins 0/6 t>=2.5=True 2sd=True
+  T50x33 - T300x99 on main: -0.0043 sd 0.0029 se 0.0012 t -3.7 wins 0/6 t>=2.5=True 2sd=False
+  per-seed main: NI 0.589 0.571 0.566 0.590 0.590 0.583 | C0 0.607 0.533 0.532 0.529 0.606 0.530 | T100x3 0.531 0.507 0.498 0.522 0.536 0.518 | T100x9 0.551 0.527 0.523 0.539 0.549 0.540 | T367x33 0.588 0.570 0.569 0.591 0.588 0.586 | T27x9 0.548 0.516 0.518 0.533 0.536 0.528 | T300x99 0.589 0.576 0.574 0.596 0.593 0.594 | T50x33 0.588 0.572 0.570 0.590 0.591 0.585
+  NI       competence 1.933e-13 busy 6.136e-05 routing 0.04639 model 0.02685 niches_ge16 9 perfect_copies 613.2 largest_niche 108.3 eff_configs 10.38 births_k 132 zero_use_share 0.5806 uses_per_evicted 8.968 perfect_share_births 0.8816 state_k 77.41 min_free 36.93
+  C0       competence 0.00632 busy 0.002508 routing 0.06838 model 0.02799 niches_ge16 8 perfect_copies 545 largest_niche 100.8 eff_configs 12.43 births_k 0 zero_use_share 0 uses_per_evicted 0 perfect_share_births 0 state_k 184.5 min_free 25.69
+  T100x3   competence 1.933e-13 busy 0.01741 routing 0.1013 model 0.02979 niches_ge16 6.167 perfect_copies 583.7 largest_niche 228.3 eff_configs 8.159 births_k 12 zero_use_share 0 uses_per_evicted 98.15 perfect_share_births 0.8723 state_k 89.29 min_free 3.759
+  T100x9   competence 1.933e-13 busy 0.007085 routing 0.08867 model 0.02919 niches_ge16 8 perfect_copies 575.8 largest_niche 182.3 eff_configs 9.609 births_k 36 zero_use_share 0.002551 uses_per_evicted 33.19 perfect_share_births 0.8569 state_k 81.12 min_free 5.772
+  T367x33  competence 1.933e-13 busy 1.143e-05 routing 0.04536 model 0.02723 niches_ge16 9 perfect_copies 604.8 largest_niche 119 eff_configs 10.87 births_k 35.97 zero_use_share 0.3387 uses_per_evicted 33.79 perfect_share_births 0.8902 state_k 67.07 min_free 27.71
+  T27x9    competence 0.0004792 busy 0.0105 routing 0.09446 model 0.02919 niches_ge16 7.167 perfect_copies 544 largest_niche 192 eff_configs 10.04 births_k 133.3 zero_use_share 0.4975 uses_per_evicted 9.022 perfect_share_births 0.8075 state_k 69.95 min_free 5.646
+  T300x99  competence 1.933e-13 busy 2.374e-05 routing 0.0399 model 0.02696 niches_ge16 9 perfect_copies 612.7 largest_niche 106 eff_configs 10.49 births_k 132 zero_use_share 0.6261 uses_per_evicted 8.954 perfect_share_births 0.8784 state_k 75.18 min_free 34.77
+  T50x33   competence 1.933e-13 busy 8.758e-05 routing 0.04484 model 0.02696 niches_ge16 9 perfect_copies 616.7 largest_niche 110.7 eff_configs 10.07 births_k 264 zero_use_share 0.6627 uses_per_evicted 4.576 perfect_share_births 0.8843 state_k 70.92 min_free 39.17
+
+=== mild: seeds [150, 151, 152, 153, 154, 155]
+  NI       rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.579 0.581 0.584 0.582 0.532 0.513 0.508 0.521 0.528 0.534 0.534 0.537
+  T100x9   rate 0.09/task*100 | 0.355 0.488 0.537 0.564 0.552 0.541 0.541 0.538 0.493 0.477 0.471 0.475 0.481 0.487 0.485 0.484
+  T27x9    rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.551 0.535 0.536 0.537 0.493 0.481 0.479 0.477 0.476 0.475 0.473 0.477
+  T300x99  rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.585 0.585 0.584 0.589 0.534 0.512 0.502 0.498 0.497 0.498 0.502 0.500
+  T100x9 - NI on main: -0.0442 sd 0.0322 se 0.0131 t -3.4 wins 0/6 t>=2.5=True 2sd=False
+  T100x9 - NI on 0.8-1.2M: -0.0396 sd 0.0234 se 0.0096 t -4.1 wins 0/6 t>=2.5=True 2sd=False
+  T100x9 - NI on 1.2-1.6M: -0.0488 sd 0.0429 se 0.0175 t -2.8 wins 0/6 t>=2.5=True 2sd=False
+  T27x9 - NI on main: -0.0471 sd 0.0266 se 0.0109 t -4.3 wins 0/6 t>=2.5=True 2sd=False
+  T27x9 - NI on 0.8-1.2M: -0.0361 sd 0.0177 se 0.0072 t -5.0 wins 0/6 t>=2.5=True 2sd=True
+  T27x9 - NI on 1.2-1.6M: -0.0581 sd 0.0356 se 0.0146 t -4.0 wins 0/6 t>=2.5=True 2sd=False
+  T300x99 - NI on main: -0.0204 sd 0.0356 se 0.0145 t -1.4 wins 2/6 t>=2.5=False 2sd=False
+  T300x99 - NI on 0.8-1.2M: -0.0068 sd 0.0238 se 0.0097 t -0.7 wins 2/6 t>=2.5=False 2sd=False
+  T300x99 - NI on 1.2-1.6M: -0.0339 sd 0.0485 se 0.0198 t -1.7 wins 2/6 t>=2.5=False 2sd=False
+  T27x9 - T100x9 on main: -0.0029 sd 0.0194 se 0.0079 t -0.4 wins 2/6 t>=2.5=False 2sd=False
+  T27x9 - T300x99 on main: -0.0268 sd 0.0194 se 0.0079 t -3.4 wins 0/6 t>=2.5=True 2sd=False
+  per-seed main: NI 0.511 0.507 0.483 0.568 0.524 0.563 | T100x9 0.484 0.485 0.476 0.471 0.467 0.508 | T27x9 0.471 0.460 0.465 0.475 0.498 0.504 | T300x99 0.471 0.517 0.505 0.494 0.518 0.528
+  NI       competence 0.02298 busy 0.001563 routing 0.08787 model 0.0276 niches_ge16 7.667 perfect_copies 498.5 largest_niche 135.3 eff_configs 10.08 births_k 264 zero_use_share 0.6334 uses_per_evicted 8.519 perfect_share_births 0.6903 state_k 221.3 min_free 17.05
+  T100x9   competence 0.02927 busy 0.009834 routing 0.1237 model 0.02958 niches_ge16 5.667 perfect_copies 249.7 largest_niche 93.33 eff_configs 6.681 births_k 72 zero_use_share 0.008722 uses_per_evicted 28.49 perfect_share_births 0.5424 state_k 276.3 min_free 2.268
+  T27x9    competence 0.04147 busy 0.008781 routing 0.1149 model 0.03019 niches_ge16 5.167 perfect_copies 449.2 largest_niche 202.2 eff_configs 9.095 births_k 266.7 zero_use_share 0.5087 uses_per_evicted 7.445 perfect_share_births 0.6978 state_k 254.2 min_free 2.537
+  T300x99  competence 0.02445 busy 0.00173 routing 0.1104 model 0.02776 niches_ge16 6.833 perfect_copies 374.5 largest_niche 102.5 eff_configs 10.77 births_k 264 zero_use_share 0.619 uses_per_evicted 7.518 perfect_share_births 0.501 state_k 286.4 min_free 10.95
+  NI       changed niches with >= 16 copies at the end, per seed [1, 1, 1, 3, 1, 3] (mean 1.67 of 3)
+  T100x9   changed niches with >= 16 copies at the end, per seed [0, 1, 1, 0, 0, 2] (mean 0.67 of 3)
+  T27x9    changed niches with >= 16 copies at the end, per seed [0, 0, 0, 2, 1, 1] (mean 0.67 of 3)
+  T300x99  changed niches with >= 16 copies at the end, per seed [0, 1, 1, 0, 1, 2] (mean 0.83 of 3)
+
+=== hard: seeds [150, 151, 152, 153, 154, 155]
+  NI       rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.579 0.581 0.584 0.582 0.439 0.424 0.420 0.422 0.430 0.435 0.439 0.445
+  T100x9   rate 0.09/task*100 | 0.355 0.488 0.537 0.564 0.552 0.541 0.541 0.538 0.416 0.410 0.408 0.405 0.408 0.412 0.411 0.412
+  T27x9    rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.551 0.535 0.536 0.537 0.416 0.411 0.412 0.409 0.410 0.409 0.410 0.413
+  T300x99  rate 0.33/task*100 | 0.355 0.488 0.537 0.564 0.585 0.585 0.584 0.589 0.436 0.415 0.405 0.411 0.415 0.419 0.428 0.441
+  T100x9 - NI on main: -0.0211 sd 0.0238 se 0.0097 t -2.2 wins 0/6 t>=2.5=False 2sd=False
+  T100x9 - NI on 0.8-1.2M: -0.0161 sd 0.0232 se 0.0095 t -1.7 wins 1/6 t>=2.5=False 2sd=False
+  T100x9 - NI on 1.2-1.6M: -0.0262 sd 0.0253 se 0.0103 t -2.5 wins 1/6 t>=2.5=True 2sd=False
+  T27x9 - NI on main: -0.0202 sd 0.0242 se 0.0099 t -2.0 wins 2/6 t>=2.5=False 2sd=False
+  T27x9 - NI on 0.8-1.2M: -0.0139 sd 0.0196 se 0.0080 t -1.7 wins 2/6 t>=2.5=False 2sd=False
+  T27x9 - NI on 1.2-1.6M: -0.0266 sd 0.0297 se 0.0121 t -2.2 wins 1/6 t>=2.5=False 2sd=False
+  T300x99 - NI on main: -0.0103 sd 0.0077 se 0.0031 t -3.3 wins 1/6 t>=2.5=True 2sd=False
+  T300x99 - NI on 0.8-1.2M: -0.0092 sd 0.0036 se 0.0015 t -6.3 wins 0/6 t>=2.5=True 2sd=True
+  T300x99 - NI on 1.2-1.6M: -0.0114 sd 0.0129 se 0.0053 t -2.2 wins 2/6 t>=2.5=False 2sd=False
+  T27x9 - T100x9 on main: +0.0009 sd 0.0342 se 0.0139 t 0.1 wins 3/6 t>=2.5=False 2sd=False
+  T27x9 - T300x99 on main: -0.0099 sd 0.0185 se 0.0075 t -1.3 wins 2/6 t>=2.5=False 2sd=False
+  per-seed main: NI 0.463 0.423 0.396 0.410 0.490 0.407 | T100x9 0.429 0.409 0.389 0.409 0.427 0.401 | T27x9 0.414 0.425 0.404 0.383 0.480 0.362 | T300x99 0.446 0.416 0.398 0.390 0.484 0.393
+  NI       competence 0.09319 busy 0.003215 routing 0.1255 model 0.03161 niches_ge16 6.5 perfect_copies 446.8 largest_niche 167.5 eff_configs 11.4 births_k 264 zero_use_share 0.6511 uses_per_evicted 7.776 perfect_share_births 0.5364 state_k 442.8 min_free 6.255
+  T100x9   competence 0.0932 busy 0.01141 routing 0.1429 model 0.03225 niches_ge16 4.667 perfect_copies 277.8 largest_niche 158.2 eff_configs 8.652 births_k 72 zero_use_share 0.01065 uses_per_evicted 26.29 perfect_share_births 0.4494 state_k 378.3 min_free 1.481
+  T27x9    competence 0.1043 busy 0.01009 routing 0.1311 model 0.03235 niches_ge16 4.667 perfect_copies 357.2 largest_niche 172.7 eff_configs 10.16 births_k 266.7 zero_use_share 0.5283 uses_per_evicted 6.856 perfect_share_births 0.5216 state_k 324.3 min_free 1.979
+  T300x99  competence 0.09671 busy 0.005673 routing 0.1322 model 0.03204 niches_ge16 6.5 perfect_copies 432.5 largest_niche 148.7 eff_configs 11.76 births_k 264 zero_use_share 0.5858 uses_per_evicted 7.643 perfect_share_births 0.4381 state_k 429.1 min_free 5.273
+  NI       changed niches with >= 16 copies at the end, per seed [1, 0, 0, 0, 1, 1] (mean 0.50 of 3)
+  T100x9   changed niches with >= 16 copies at the end, per seed [1, 0, 0, 0, 0, 1] (mean 0.33 of 3)
+  T27x9    changed niches with >= 16 copies at the end, per seed [0, 0, 0, 0, 1, 0] (mean 0.17 of 3)
+  T300x99  changed niches with >= 16 copies at the end, per seed [1, 0, 0, 0, 1, 1] (mean 0.50 of 3)
+
+PART 2: the same regimes from the start (stationary; paired with NI by seed and task stream only)
+  NI       0.355 0.488 0.537 0.564 0.579 0.581 0.584 0.582 0.579 0.579 0.583 0.584 0.583 0.579 0.582 0.582
+  27x9     0.304 0.364 0.391 0.415 0.426 0.439 0.450 0.456 0.468 0.468 0.477 0.478 0.486 0.486 0.491 0.495
+  300x99   0.359 0.489 0.531 0.553 0.562 0.578 0.590 0.589 0.589 0.591 0.588 0.590 0.587 0.590 0.586 0.590
+  50x33    0.350 0.463 0.520 0.557 0.575 0.581 0.583 0.585 0.584 0.584 0.582 0.584 0.583 0.584 0.580 0.582
+  200x33   0.370 0.479 0.524 0.549 0.570 0.573 0.576 0.577 0.576 0.578 0.584 0.583 0.581 0.580 0.582 0.582
+  27x9 - NI on 0-0.4M: -0.1175 sd 0.0384 se 0.0157 t -7.5 wins 0/6 t>=2.5=True 2sd=True
+  27x9 - NI on S3: -0.0920 sd 0.0292 se 0.0119 t -7.7 wins 0/6 t>=2.5=True 2sd=True
+  27x9 - NI on whole: -0.1142 sd 0.0341 se 0.0139 t -8.2 wins 0/6 t>=2.5=True 2sd=True
+  300x99 - NI on 0-0.4M: -0.0031 sd 0.0402 se 0.0164 t -0.2 wins 2/6 t>=2.5=False 2sd=False
+  300x99 - NI on S3: +0.0067 sd 0.0032 se 0.0013 t 5.2 wins 6/6 t>=2.5=True 2sd=True
+  300x99 - NI on whole: +0.0026 sd 0.0118 se 0.0048 t 0.5 wins 4/6 t>=2.5=False 2sd=False
+  50x33 - NI on 0-0.4M: -0.0135 sd 0.0187 se 0.0076 t -1.8 wins 1/6 t>=2.5=False 2sd=False
+  50x33 - NI on S3: +0.0007 sd 0.0014 se 0.0006 t 1.3 wins 5/6 t>=2.5=False 2sd=False
+  50x33 - NI on whole: -0.0027 sd 0.0056 se 0.0023 t -1.2 wins 2/6 t>=2.5=False 2sd=False
+  200x33 - NI on 0-0.4M: -0.0057 sd 0.0344 se 0.0141 t -0.4 wins 3/6 t>=2.5=False 2sd=False
+  200x33 - NI on S3: -0.0004 sd 0.0027 se 0.0011 t -0.4 wins 3/6 t>=2.5=False 2sd=False
+  200x33 - NI on whole: -0.0036 sd 0.0109 se 0.0044 t -0.8 wins 2/6 t>=2.5=False 2sd=False
+  per-seed S3: NI 0.589 0.571 0.566 0.590 0.590 0.583 | 27x9 0.452 0.454 0.499 0.526 0.502 0.504 | 300x99 0.593 0.576 0.577 0.594 0.595 0.594 | 50x33 0.590 0.569 0.568 0.591 0.591 0.584 | 200x33 0.592 0.569 0.567 0.589 0.586 0.583
+  NI       competence 1.933e-13 busy 6.136e-05 routing 0.04639 model 0.02685 niches_ge16 9 perfect_copies 613.2 largest_niche 108.3 eff_configs 10.38 births_k 132 zero_use_share 0.5806 uses_per_evicted 8.968 perfect_share_births 0.8816 state_k 77.41 min_free 36.93
+           time until all 9 niches have >= 16 copies, per seed: [260000.0, 240000.0, 460000.0, 480000.0, 300000.0, 660000.0]
+  27x9     competence 0.01985 busy 0.02512 routing 0.107 model 0.03098 niches_ge16 6 perfect_copies 429.5 largest_niche 163.8 eff_configs 10.2 births_k 133.3 zero_use_share 0.4288 uses_per_evicted 9.092 perfect_share_births 0.7003 state_k 148.4 min_free 2.819
+           time until all 9 niches have >= 16 copies, per seed: [nan, nan, nan, nan, nan, nan]
+  300x99   competence 1.933e-13 busy 1.342e-06 routing 0.03877 model 0.0266 niches_ge16 9 perfect_copies 613.7 largest_niche 106.5 eff_configs 10.6 births_k 132 zero_use_share 0.6131 uses_per_evicted 9.11 perfect_share_births 0.8839 state_k 73.65 min_free 37.72
+           time until all 9 niches have >= 16 copies, per seed: [520000.0, 380000.0, 600000.0, 480000.0, 820000.0, 600000.0]
+  50x33    competence 1.933e-13 busy 1.588e-05 routing 0.0456 model 0.02684 niches_ge16 9 perfect_copies 615.5 largest_niche 120.3 eff_configs 9.861 births_k 264 zero_use_share 0.6943 uses_per_evicted 4.66 perfect_share_births 0.8875 state_k 81.65 min_free 37.57
+           time until all 9 niches have >= 16 copies, per seed: [500000.0, 420000.0, 480000.0, 360000.0, 360000.0, 480000.0]
+  200x33   competence 1.933e-13 busy 5.386e-05 routing 0.04655 model 0.02711 niches_ge16 9 perfect_copies 609 largest_niche 120.7 eff_configs 10.39 births_k 66 zero_use_share 0.4854 uses_per_evicted 17.99 perfect_share_births 0.8782 state_k 74.09 min_free 32.9
+           time until all 9 niches have >= 16 copies, per seed: [940000.0, 400000.0, 380000.0, 440000.0, 440000.0, 560000.0]
+
+condition 3 (equal rate, different timing; effect in both parts with the same sign): {'27x9': (-0.0515, -21.4, -0.092, -7.7, True), '300x99': (0.0054, 3.6, 0.0067, 5.2, True)}
+saved results/h35c_timing.json
