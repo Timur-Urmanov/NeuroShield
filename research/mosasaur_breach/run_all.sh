@@ -14,7 +14,7 @@ if [[ $stage == v3 ]]; then
   cd ../v3/src
   mkdir -p ../results/data ../results/figs ../results/anim
   for s in fit_muscle verify_v3 study_lungs study_anatomy validation3 study_physio study_froude_islands \
-           study_stability uncertainty3 reopt3 figures3 animate3; do
+           study_stability uncertainty3 reopt3 uq_reopt figures3 animate3; do
     log "v3: python3 $s.py"; python3 "$s.py" > "../results/data/$s.log" 2>&1
   done
   log "done"; exit 0
