@@ -43,11 +43,12 @@ print("1", reg, flush=True)
 
 # ------------------------------------------------------------------ 2 energy ledger
 led = {}
-fig, axs = plt.subplots(1, 4, figsize=(22, 4.5))
+fig, axs = plt.subplots(1, 5, figsize=(27, 4.5))
 cases = [("gas isothermal", dict(lungs=True, n_poly=1.0), dict(gam1=60)),
          ("gas adiabatic + stiff chest", dict(lungs=True, n_poly=1.4, K_cw=3e4), dict(gam1=60)),
          ("gas + roll 60°", dict(lungs=True, roll_model=True), dict(gam1=45, roll=60, roll_depth=8, roll_rate=60)),
-         ("all mechanisms", ALL, OPT2)]
+         ("all mechanisms", ALL, OPT2),
+         ("caudal-fin lift (fluke)", dict(fin_lift=True, fin_orient="horizontal", lungs=True), dict(gam1=60))]
 for k, (name, kw, ctrl) in enumerate(cases):
     an = Animal(**BASE2, **kw)
     r = simulate(an, ctrl, runup=30.0, dt=2.5e-4, rec_every=8)
@@ -137,19 +138,24 @@ def cg_hist(an, D):
 cgh = cg_hist(an, D)
 vcg = np.gradient(cgh, D["t"], axis=0)
 OUT["momentum_space"] = dict(dP_rel=float(np.abs(vcg - vcg[0]).max() / max(np.abs(vcg[0]).max(), 1e-9)))
-# ballistic with everything on (work capacity raised so that the animal does leave the water)
-an = Animal(**dict(BASE2, **dict(ALL, phys=dict(HYPOTHESES["D_endotherm"], k_W=20.0))))
-r = simulate(an, OPT2, runup=80.0, dt=2.5e-4, rec_every=4)
-D = unpack_record(an, r["R"])
-cgh = cg_hist(an, D)
-air = D["clear"] > 0.05
-bal = None
-if air.sum() > 20:
-    tt = D["t"][air]; zc = cgh[air, 1]; xc = cgh[air, 0]
-    pz = np.polyfit(tt, zc, 2); px = np.polyfit(tt, xc, 1)
-    bal = dict(g_fit=float(-2 * pz[0]), dev_z_m=float(np.abs(np.polyval(pz, tt) - zc).max()),
-               dev_x_m=float(np.abs(np.polyval(px, tt) - xc).max()), airborne_s=float(tt[-1] - tt[0]),
-               thrust_in_air_max_N=float(np.abs(D["T"][air]).max()), CL_in_air=float(np.abs(D["CL"][air]).max()))
+# ballistic after full exit: (a) contour+roll+caudal-fin lift, v2 optimum with roll 90; (b) lungs+contour, 300 W/kg vertical
+bal = {}
+for bname, akw_b, ctrl_b in [("contour+roll+fin_lift", dict(BASE2, contour=True, roll_model=True, fin_lift=True),
+                              dict(OPT2, roll=90, roll_depth=8, roll_rate=60)),
+                             ("lungs+contour, 300 W/kg", dict(BASE2, lungs=True, contour=True, P_spec=300.0), dict(gam1=90))]:
+    an = Animal(**akw_b)
+    r = simulate(an, ctrl_b, runup=80.0, dt=2.5e-4, rec_every=4)
+    D = unpack_record(an, r["R"])
+    cgh = cg_hist(an, D)
+    air = D["clear"] > 0.05
+    if air.sum() > 20:
+        tt = D["t"][air]; zc = cgh[air, 1]; xc = cgh[air, 0]
+        pz = np.polyfit(tt, zc, 2); px = np.polyfit(tt, xc, 1)
+        bal[bname] = dict(max_clear=float(r["max_clear"]), g_fit=float(-2 * pz[0]), dev_z_m=float(np.abs(np.polyval(pz, tt) - zc).max()),
+                          dev_x_m=float(np.abs(np.polyval(px, tt) - xc).max()), airborne_s=float(tt[-1] - tt[0]),
+                          thrust_in_air_max_N=float(np.abs(D["T"][air]).max()), Fbuoy_in_air_max_N=float(np.abs(D["Fbuoy"][air]).max()))
+    else:
+        bal[bname] = dict(max_clear=float(r["max_clear"]), note="no full exit")
 OUT["ballistic_all_mechanisms"] = bal
 print("5", OUT["momentum_space"], bal, flush=True)
 

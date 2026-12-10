@@ -1,0 +1,78 @@
+{
+ "A_ectotherm|вертикально|clear": {
+  "k_W": null
+ },
+ "A_ectotherm|вертикально|frac": {
+  "k_W": 4.136310932068141,
+  "mech_W_per_kg_muscle": 35.52969790815919,
+  "cap_W_per_kg_muscle": 35.52969790815919,
+  "f_opt": 0.8758793969849246,
+  "work_per_cycle_J_per_kg": 40.56460059508709
+ },
+ "A_ectotherm|оптимум v2|clear": {
+  "k_W": null
+ },
+ "A_ectotherm|оптимум v2|frac": {
+  "k_W": null
+ },
+ "B_gigantotherm|вертикально|clear": {
+  "k_W": null
+ },
+ "B_gigantotherm|вертикально|frac": {
+  "k_W": 2.92961925618854,
+  "mech_W_per_kg_muscle": 37.76178090792786,
+  "cap_W_per_kg_muscle": 37.76178090792786,
+  "f_opt": 1.0,
+  "work_per_cycle_J_per_kg": 37.76178090792786
+ },
+ "B_gigantotherm|оптимум v2|clear": {
+  "k_W": null
+ },
+ "B_gigantotherm|оптимум v2|frac": {
+  "k_W": 3.715942237109939,
+  "mech_W_per_kg_muscle": 47.89721269337203,
+  "cap_W_per_kg_muscle": 47.89721269337203,
+  "f_opt": 1.0,
+  "work_per_cycle_J_per_kg": 47.89721269337203
+ },
+ "C_intermediate|вертикально|clear": {
+  "k_W": null
+ },
+ "C_intermediate|вертикально|frac": {
+  "k_W": 2.5092109726284764,
+  "mech_W_per_kg_muscle": 40.747766589048965,
+  "cap_W_per_kg_muscle": 40.747766589048965,
+  "f_opt": 1.0,
+  "work_per_cycle_J_per_kg": 40.747766589048965
+ },
+ "C_intermediate|оптимум v2|clear": {
+  "k_W": null
+ },
+ "C_intermediate|оптимум v2|frac": {
+  "k_W": 3.0398169100476373,
+  "mech_W_per_kg_muscle": 49.36442223282322,
+  "cap_W_per_kg_muscle": 49.36442223282322,
+  "f_opt": 1.0,
+  "work_per_cycle_J_per_kg": 49.36442223282322
+ },
+ "D_endotherm|вертикально|clear": {
+  "k_W": null
+ },
+ "D_endotherm|вертикально|frac": {
+  "k_W": 2.0712233307039787,
+  "mech_W_per_kg_muscle": 41.241632101439926,
+  "cap_W_per_kg_muscle": 41.241632101439926,
+  "f_opt": 1.0,
+  "work_per_cycle_J_per_kg": 41.241632101439926
+ },
+ "D_endotherm|оптимум v2|clear": {
+  "k_W": null
+ },
+ "D_endotherm|оптимум v2|frac": {
+  "k_W": 2.5273547259043743,
+  "mech_W_per_kg_muscle": 50.323995607058336,
+  "cap_W_per_kg_muscle": 50.323995607058336,
+  "f_opt": 1.0,
+  "work_per_cycle_J_per_kg": 50.323995607058336
+ }
+}

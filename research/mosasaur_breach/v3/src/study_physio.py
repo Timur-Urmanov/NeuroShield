@@ -94,7 +94,7 @@ def profiles(kWs):
     for ax, (tt, _) in zip(axs.flat, titles):
         ax.set_title(tt, fontsize=10); ax.set_xlabel("t, с (последние 2L разгона + выход)"); ax.grid(alpha=.3)
     axs[0, 0].legend(fontsize=6)
-    fig.suptitle("Временные профили: пунктир — k_W=1 (мышца по модели рабочей петли), сплошная — k_W, нужный для полного выхода")
+    fig.suptitle("Временные профили: пунктир — k_W=1 (мышца по модели рабочей петли), сплошная — k_W, откалиброванный по горбачу (6.6)")
     fig.tight_layout(); fig.savefig(os.path.join(FIG, "v3_physio_profiles.png"), dpi=105); plt.close(fig)
     save(summ, "physio_profiles.json")
     return summ
@@ -184,9 +184,14 @@ def part_coupled(kW_ref):
 
 
 if __name__ == "__main__":
-    part_cap()
-    req = part_required()
-    kW_ref = {h: (req[f"{h}|оптимум v2|clear"]["k_W"] or 40.0) for h in HN}
+    from common3 import load
+    if "skip_req" not in sys.argv:
+        part_cap()
+        req = part_required()
+    # profiles and the coupled study use the humpback-calibrated work capacity for every hypothesis
+    # (the k_W needed for full clearance does not exist below 40 for any hypothesis: see physio_required.json)
+    kc = load("validation3.json")["calibration"]["k_W_set1"]
+    kW_ref = {h: kc for h in HN}
     profiles(kW_ref)
     part_coupled(kW_ref)
     print("done", time.time() - T0)

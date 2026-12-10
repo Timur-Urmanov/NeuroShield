@@ -181,6 +181,11 @@ DEFAULT = dict(
     fin_lobe_v=0.55, fin_lobe_d=0.45, fin_sweep=35.0,   # fractions of fin span, sweep deg (hypocercal)
     fl_len_fore=1.4, fl_len_hind=0.9, fl_drop=0.15,     # adducted flipper length behind the root, m; ventral drop, m
     ripple_phase=0.0,
+    # ---- passive caudal-fin lift (Phase III addition, used when fin_lift=True) ----
+    fin_lift=False,             # stabilising lift of the caudal fin against crossflow at the tail
+    fin_orient="vertical",      # "vertical": shark/mosasaur/ichthyosaur fin (acts in the vertical plane ~ sin^2 roll)
+                                # "horizontal": cetacean flukes (~ cos^2 roll)
+    CLmax_fin=1.0,
     # ---- physiology ----
     phys=None,                  # dict overriding PHYS_DEFAULT
 )
@@ -305,6 +310,7 @@ class Animal:
         self.Ug, self.Pg, self.Tt, self.Pt, self.Ft = build_thrust_table(
             p["fin_span"], p["fin_chord"], p["heave"], p["f_max"], P_top, p["eta_3d"], p["CL_stall"], pcap_W=pcap)
         self.s_fin = Ns - 1
+        self.AR_fin = p["fin_span"] ** 2 / max(p["fin_span"] * p["fin_chord"], 1e-9)
         self.s_fore = int(np.argmin(np.abs(xs - p["x_fore"] * L)))
         self.s_hind = int(np.argmin(np.abs(xs - p["x_hind"] * L)))
         self.I_cg = np.sum(m * (xs - self.xcg) ** 2)
@@ -365,7 +371,11 @@ class Animal:
                        p["fin_lobe_v"] * p["fin_span"], p["fin_lobe_d"] * p["fin_span"], np.radians(p["fin_sweep"]),
                        p["fl_len_fore"], p["fl_len_hind"], p["fl_drop"], p["ripple_phase"],
                        ph["eta_pos"], ph["c_neg"], self.P_aer, self.P_an, self.E_an0,
-                       self.dgrid[1] - self.dgrid[0], self.Hb.shape[1]])
+                       self.dgrid[1] - self.dgrid[0], self.Hb.shape[1],
+                       # 36.. passive caudal-fin lift
+                       float(p["fin_lift"]), p["fin_span"] * p["fin_chord"],
+                       2 * np.pi * self.AR_fin / (self.AR_fin + 2), p["CLmax_fin"],
+                       1.0 if p["fin_orient"] == "horizontal" else 0.0])
         return (sc, self.link_of, self.d_s, self.m, self.vol, self.vt, self.vg0, self.h, self.w, self.per,
                 self.ma_n, self.ma_ax, self.e_off, self.stab, self.Sint, self.Hb,
                 self.k_pass, self.c_pass, self.phi_max, self.k_lim, self.c_lim, self.tau_max, self.Kp, self.Kd,
@@ -430,6 +440,7 @@ def rhs(y, t, n, NL, sc, link_of, d_s, m, vol, vt, vg0, h, w, per, ma_n0, ma_ax0
     lobe_v = sc[22]; lobe_d = sc[23]; sweep = sc[24]; fl_f = sc[25]; fl_h = sc[26]; fl_drop = sc[27]
     rph = sc[28]; eta_pos = sc[29]; c_neg = sc[30]; P_aer = sc[31]; P_an = sc[32]; E_an0 = sc[33]
     dd = sc[34]
+    finl_on = sc[36] > 0; S_cf = sc[37]; CLa_cf = sc[38]; CLmx_cf = sc[39]; orient_cf = sc[40]
     cr = np.cos(roll); srl = np.sin(roll)
     Ns = m.size
     q = y[:n]; qd = y[n:2 * n]
@@ -529,6 +540,21 @@ def rhs(y, t, n, NL, sc, link_of, d_s, m, vol, vt, vg0, h, w, per, ma_n0, ma_ax0
             fn = -0.5 * 1025.0 * Cd_n * (2 * w[s] * sfac_d * sc[17]) * sub * abs(vn) * vn
             dfx = fa * ex[i] + fn * nx[i]; dfz = fa * ez[i] + fn * nz[i]
             Fx += dfx; Fz += dfz; P_drag += dfx * vx + dfz * vz
+            if finl_on and s == sidx[0]:
+                # passive lift of the caudal fin opposing the crossflow at the tail (quasi-steady, finite span)
+                U2 = vx * vx + vz * vz
+                if U2 > 1e-6:
+                    Uc = np.sqrt(U2); ux = vx / Uc; uz = vz / Uc
+                    CLc = -CLa_cf * vn / Uc
+                    if ve < 0: CLc = -CLc
+                    if CLc > CLmx_cf: CLc = CLmx_cf
+                    if CLc < -CLmx_cf: CLc = -CLmx_cf
+                    gor = cr * cr if orient_cf > 0.5 else srl * srl
+                    qc = 0.5 * 1025.0 * U2 * S_cf * sub * gor
+                    ARc = CLa_cf / (2 * np.pi - CLa_cf) * 2.0
+                    CDi = CLc * CLc / (np.pi * ARc * 0.9)
+                    Lx = -uz * qc * CLc - ux * qc * CDi; Lz = ux * qc * CLc - uz * qc * CDi
+                    Fx += Lx; Fz += Lz; P_drag += Lx * vx + Lz * vz
         if contour_on and (s == sidx[1] or s == sidx[2]):
             # adducted flipper: tip lies behind the root along the body and slightly ventral
             lf = fl_f if s == sidx[1] else fl_h
