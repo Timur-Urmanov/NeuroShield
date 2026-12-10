@@ -1,0 +1,10 @@
+L x P_spec (vertical) done
+L x P_spec (best) done
+angle x runup/L done
+k_swim x P_spec (best) done
+flexibility x P_spec (best + active arch) done
+flexibility x P_spec (best, no arch) done
+grids 3.5643410682678223
+vertical {'P_spec|vertical': 162.59765625, 'k_swim|vertical': 0.86015625, 'mass|vertical': None, 'L(isometric)|vertical': None}
+best {'P_spec|vertical': 162.59765625, 'k_swim|vertical': 0.86015625, 'mass|vertical': None, 'L(isometric)|vertical': None, 'P_spec|best': 121.42578125, 'k_swim|best': 1.5632812499999997, 'mass|best': None, 'L(isometric)|best': None}
+total 101.03013205528259

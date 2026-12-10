@@ -26,7 +26,9 @@ if __name__ == "__main__":
         s = {k: float(f(r)) for k, (_, f) in PRIORS.items()}
         samples.append(s)
     out = {}
-    for tag, ctrl in [("best", dict(gam1=40, flip_after_exit=1, gam_post=10)), ("vertical", dict(gam1=90))]:
+    opt = json.load(open(os.path.join(DAT, "strategies.json")))["optimum_flex"]["ctrl"]
+    for tag, ctrl in [("best", dict(gam1=40, flip_after_exit=1, gam_post=10)), ("vertical", dict(gam1=90)),
+                      ("optimum", {k: float(v) for k, v in opt.items()})]:
         jobs = [(dict(BASE, **s), ctrl, 80.0, dict(dt=2.5e-4)) for s in samples]
         res = pmap(jobs)
         out[tag] = [dict(params=s, **rr) for s, rr in zip(samples, res)]

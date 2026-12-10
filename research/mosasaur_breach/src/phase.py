@@ -32,6 +32,7 @@ def grid(name, axes, make):
     keys = list(axes)
     pts = [dict(zip(keys, v)) for v in np.array(np.meshgrid(*[axes[k] for k in keys], indexing="ij")).reshape(len(keys), -1).T]
     jobs = [make(**p) for p in pts]
+    jobs = [(a, c, ru, dt if isinstance(dt, dict) else dict(dt=float(dt))) for a, c, ru, dt in jobs]
     res = pmap(jobs)
     rows = []
     for p, j, r in zip(pts, jobs, res):

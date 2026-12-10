@@ -60,11 +60,13 @@ def fig_rigid_flex():
 
 # ------------------------------------------------------------------ trajectories + deformation decomposition
 def fig_traj():
+    opt = {k: float(v) for k, v in J("strategies.json")["optimum_flex"]["ctrl"].items()}
     cases = [("Вертикаль, гибкое", BASE, dict(gam1=90)),
              ("40° + ласты (лучшая простая), гибкое", BASE, BEST),
-             ("35° + активный прогиб, гибкое", BASE, dict(gam1=35, curv_amp=1.0, curv_mode=0, curv_t0=0.0)),
+             ("Оптимум DE: 41° + подъём носа ластами\nс глубины 6 м + прогиб, гибкое", BASE, opt),
+             ("тот же оптимум, ЖЁСТКОЕ тело", dict(BASE, NL=1), opt),
              ("Оптимистичный, вертикаль", OPT, dict(gam1=90))]
-    fig, axs = plt.subplots(2, 4, figsize=(20, 9), gridspec_kw=dict(height_ratios=[1.4, 1]))
+    fig, axs = plt.subplots(2, 5, figsize=(25, 9), gridspec_kw=dict(height_ratios=[1.4, 1]))
     for k, (tt, akw, ctrl) in enumerate(cases):
         an = animal(**akw); r = simulate(an, ctrl, runup=80, dt=2.5e-4, rec_every=40)
         D = unpack_record(an, r["R"]); te = r["t_head_exit"]
@@ -73,7 +75,7 @@ def fig_traj():
         for i, j in enumerate(sel):
             a.plot(D["pts"][j, :, 0], D["pts"][j, :, 1], "-", lw=2.5, color=plt.cm.viridis(i / max(len(sel) - 1, 1)))
         a.axhline(0, color="#1f4e99"); a.axhspan(-30, 0, color="#3a7bd5", alpha=.12)
-        a.set_aspect("equal"); a.set_ylim(-14, 16)
+        a.set_ylim(-14, 16); a.set_xlim(-20, 26); a.set_aspect("equal", adjustable="box")
         a.set_title(f"{tt}\n{REGIMES[classify(r, an.L)]}, зазор {r['max_clear']:+.2f} м", fontsize=9)
         # deformation: commanded (active) vs actual
         b = axs[1, k]
@@ -272,9 +274,27 @@ def fig_uncertainty():
     save(fig, "f10_uncertainty.png")
 
 
+def fig_explore():
+    E = J("explore_extra.json")
+    fig, ax = plt.subplots(1, 2, figsize=(14, 4.8))
+    for body, col in [("flex", "#c0392b"), ("rigid", "#2c3e50")]:
+        rr = [r for r in E["pullup_depth"] if r["body"] == body]
+        ax[0].plot([r["d_switch"] for r in rr], [r["clear"] for r in rr], "o-", color=col, label="гибкое" if body == "flex" else "жёсткое")
+    ax[0].axhline(0, color="k", lw=.6); ax[0].set_xlabel("глубина головы в момент команды «нос вверх», м")
+    ax[0].set_ylabel("макс. зазор, м"); ax[0].legend(); ax[0].set_title("Поздний подъём носа ластами (41° разгон, 80 м)")
+    for c, col in [("vertical", "#2c3e50"), ("60+flip", "#2980b9"), ("40+flip", "#27ae60"), ("optimum", "#c0392b")]:
+        rr = [r for r in E["runup"] if r["ctrl"] == c]
+        ax[1].plot([r["v"] for r in rr], [r["clear"] for r in rr], "o-", color=col, label=c)
+        for r in rr[::3]: ax[1].annotate(f"{r['runup']:.0f} м", (r["v"], r["clear"]), fontsize=6)
+    ax[1].axhline(0, color="k", lw=.6); ax[1].set_xlabel("скорость выхода головы, м/с (меняется длиной разгона)")
+    ax[1].set_ylabel("макс. зазор, м"); ax[1].legend(fontsize=8)
+    ax[1].set_title("Немонотонность: «медленная плоская» ветвь (разгон 10–20 м)\nи «быстрая» ветвь")
+    save(fig, "f3b_pullup_and_runup.png")
+
+
 if __name__ == "__main__":
     import sys
-    which = sys.argv[1:] or ["rigid_flex", "traj", "active_passive", "energy", "phase", "universal", "scaling", "validation", "uncertainty"]
+    which = sys.argv[1:] or ["rigid_flex", "explore", "traj", "active_passive", "energy", "phase", "universal", "scaling", "validation", "uncertainty"]
     for w in which:
         try:
             globals()["fig_" + w]()

@@ -1,0 +1,11 @@
+calibrated P_spec = 399.952392578125 W/kg muscle; 119.9857177734375 W/kg body
+humpback         v_exit_max=4.42 m/s  regime=2 clear=-0.72  obs={'depth': 29.0, 'angle': 70.0, 'v_obs_mean': 6.1, 'v_obs_sd': 1.8, 'v_obs_max': 8.9, 'set': 'calibration'}
+minke            v_exit_max=12.29 m/s  regime=4 clear=+3.22  obs={'depth': 20.0, 'angle': 60.0, 'v_obs_mean': 2.7, 'v_obs_sd': 0.6, 'v_obs_max': 3.4, 'set': 'validation'}
+basking shark    v_exit_max=6.33 m/s  regime=4 clear=+1.36  obs={'depth': 28.0, 'angle': 76.0, 'v_obs_mean': 5.0, 'v_obs_sd': 0.6, 'v_obs_max': 5.7, 'set': 'validation'}
+white shark      v_exit_max=8.42 m/s  regime=4 clear=+1.52  obs={'depth': 20.0, 'angle': 70.0, 'v_obs_mean': 4.8, 'v_obs_sd': None, 'v_obs_max': 6.5, 'set': 'validation'}
+spotted dolphin  v_exit_max=8.36 m/s  regime=1 clear=-1.14  obs={'depth': None, 'angle': 45.0, 'v_obs_mean': 8.2, 'v_obs_sd': None, 'v_obs_max': None, 'set': 'validation'}
+mosasaur         v_exit_max=12.99 m/s  regime=4 clear=+2.82  obs=None
+humpback scan done
+basking shark scan done
+white shark scan done
+minke scan done

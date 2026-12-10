@@ -32,8 +32,9 @@ if __name__ == "__main__":
             for sname, c in STRATS.items():
                 jobs.append((akw, c, 80.0, dict(dt=2.5e-4))); meta.append(dict(rho=float(rho), M=float(M), variant=variant, strat=sname))
     res = pmap(jobs)
-    OUT["A"] = [dict(**m, **r) for m, r in zip(meta, res)]
+    OUT["A"] = [{**r, **m} for m, r in zip(meta, res)]
     print("A done", time.time() - t0, flush=True)
+    json.dump(OUT, open(os.path.join(DAT, "scaling.json"), "w"), indent=1, ensure_ascii=False, default=float)
     # ---------------- B
     jobs = []; meta = []
     Ls = [3, 4, 5, 6, 8, 10, 12, 13, 14, 16, 18]
@@ -48,6 +49,6 @@ if __name__ == "__main__":
                     jobs.append((akw, c, ru, dict(dt=dt)))
                     meta.append(dict(L=L, variant=variant, runup=ru_name, strat=sname))
     res = pmap(jobs)
-    OUT["B"] = [dict(**m, **r) for m, r in zip(meta, res)]
+    OUT["B"] = [{**r, **m} for m, r in zip(meta, res)]
     json.dump(OUT, open(os.path.join(DAT, "scaling.json"), "w"), indent=1, ensure_ascii=False, default=float)
     print("B done", time.time() - t0, flush=True)

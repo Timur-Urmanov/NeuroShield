@@ -55,7 +55,9 @@ def run_max(name, P_spec):
     o = OBS.get(name, dict(depth=29.0, angle=70.0))
     s = species(name, P_spec)
     ru = o["depth"] / np.sin(np.radians(o["angle"])) if o.get("depth") else 6.0 * s["L"]
-    return (s, dict(gam1=o["angle"]), float(ru), dict(dt=dt_for(s["L"])))
+    # no active attitude control (CL = 0): an autopilot tuned for the mosasaur's 1 m^2 flippers saturates
+    # on a humpback's 6.4 m^2 flippers and its drag -- a controller artefact, not a property of the animal
+    return (s, dict(gam1=o["angle"], attitude_on=0), float(ru), dict(dt=dt_for(s["L"])))
 
 
 if __name__ == "__main__":
@@ -88,7 +90,7 @@ if __name__ == "__main__":
             for eff in [0.1, 0.2, 0.3, 0.45, 0.6, 0.8, 1.0, 1.3, 1.7]:
                 s = species(n, Pcal * eff)
                 ru = (OBS[n]["depth"] or 6 * s["L"]) / np.sin(np.radians(ang)) if OBS[n]["depth"] else 6 * s["L"]
-                jobs.append((s, dict(gam1=ang), float(ru), dict(dt=dt_for(s["L"]))))
+                jobs.append((s, dict(gam1=ang, attitude_on=0), float(ru), dict(dt=dt_for(s["L"]))))
                 meta.append(dict(angle=ang, effort=eff))
         rr = pmap(jobs)
         scan[n] = [dict(**m, **r) for m, r in zip(meta, rr)]

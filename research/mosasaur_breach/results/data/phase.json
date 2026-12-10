@@ -1,0 +1,2664 @@
+{
+ "L_P_vertical": {
+  "axes": {
+   "L": [
+    3.0,
+    4.0,
+    5.0,
+    6.5,
+    8.0,
+    10.0,
+    13.0,
+    16.0,
+    18.0
+   ],
+   "P": [
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0,
+    150.0,
+    200.0,
+    250.0,
+    320.0,
+    400.0
+   ]
+  },
+  "rows": [
+   {
+    "L": 3.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   }
+  ]
+ },
+ "L_P_best": {
+  "axes": {
+   "L": [
+    3.0,
+    4.0,
+    5.0,
+    6.5,
+    8.0,
+    10.0,
+    13.0,
+    16.0,
+    18.0
+   ],
+   "P": [
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0,
+    150.0,
+    200.0,
+    250.0,
+    320.0,
+    400.0
+   ]
+  },
+  "rows": [
+   {
+    "L": 3.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 3.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 4.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 5.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 6.5,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 8.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 10.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not numpy.float64",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 13.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 16.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 40.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "L": 18.0,
+    "P": 400.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   }
+  ]
+ },
+ "angle_runup": {
+  "axes": {
+   "angle": [
+    20.0,
+    30.0,
+    40.0,
+    45.0,
+    50.0,
+    60.0,
+    75.0,
+    90.0
+   ],
+   "ru": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    9.0
+   ]
+  },
+  "rows": [
+   {
+    "angle": 20.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 20.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 30.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 40.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 45.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 50.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 60.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 75.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 0.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 1.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 1.5,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 2.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 3.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 4.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 6.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "angle": 90.0,
+    "ru": 9.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   }
+  ]
+ },
+ "drag_P": {
+  "axes": {
+   "k": [
+    1.0,
+    1.25,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.0
+   ],
+   "P": [
+    60.0,
+    80.0,
+    100.0,
+    120.0,
+    150.0,
+    200.0,
+    250.0,
+    320.0
+   ]
+  },
+  "rows": [
+   {
+    "k": 1.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.25,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 1.5,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 2.5,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 3.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 60.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 80.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 150.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 250.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "k": 4.0,
+    "P": 320.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   }
+  ]
+ },
+ "flex_P": {
+  "axes": {
+   "flex": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.5
+   ],
+   "P": [
+    100.0,
+    120.0,
+    140.0,
+    160.0,
+    200.0
+   ]
+  },
+  "rows": [
+   {
+    "flex": 0.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   }
+  ]
+ },
+ "flex_P_nocurl": {
+  "axes": {
+   "flex": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.5
+   ],
+   "P": [
+    100.0,
+    120.0,
+    140.0,
+    160.0,
+    200.0
+   ]
+  },
+  "rows": [
+   {
+    "flex": 0.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.25,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 0.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.0,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 1.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 100.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 120.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 140.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 160.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   },
+   {
+    "flex": 2.5,
+    "P": 200.0,
+    "error": "flex.simulate() argument after ** must be a mapping, not float",
+    "regime": -1
+   }
+  ]
+ },
+ "critical": {
+  "P_spec|vertical": {
+   "x": 162.59765625,
+   "bracket": [
+    162.265625,
+    162.9296875
+   ],
+   "hist": [
+    [
+     60.0,
+     -4.525786336146585
+    ],
+    [
+     400.0,
+     7.00331477067792
+    ],
+    [
+     230.0,
+     1.9856548119297133
+    ],
+    [
+     145.0,
+     -0.421312715881071
+    ],
+    [
+     187.5,
+     1.078266573941865
+    ],
+    [
+     166.25,
+     0.1938954813874123
+    ],
+    [
+     155.625,
+     -0.17282504090738615
+    ],
+    [
+     160.9375,
+     -0.08659051299274868
+    ],
+    [
+     163.59375,
+     0.02271908528161258
+    ],
+    [
+     162.265625,
+     -0.17638037366565018
+    ],
+    [
+     162.9296875,
+     0.22289088144999458
+    ]
+   ]
+  },
+  "k_swim|vertical": {
+   "x": 0.86015625,
+   "bracket": [
+    0.8578124999999999,
+    0.8624999999999999
+   ],
+   "hist": [
+    [
+     0.6,
+     0.6237311212039682
+    ],
+    [
+     3.0,
+     -3.7103530881926963
+    ],
+    [
+     1.8,
+     -2.005926909935707
+    ],
+    [
+     1.2,
+     -0.8548233192533707
+    ],
+    [
+     0.8999999999999999,
+     -0.4013784494483381
+    ],
+    [
+     0.75,
+     0.1955798945109095
+    ],
+    [
+     0.825,
+     0.1363645973179104
+    ],
+    [
+     0.8624999999999999,
+     -0.20345713010566935
+    ],
+    [
+     0.84375,
+     0.09182156908782989
+    ],
+    [
+     0.8531249999999999,
+     0.05029454533631149
+    ],
+    [
+     0.8578124999999999,
+     0.0030011323339469292
+    ]
+   ]
+  },
+  "mass|vertical": {
+   "x": null,
+   "bracket": [
+    4000.0,
+    14000.0
+   ],
+   "f": [
+    -2.4243684013552422,
+    -1.0159210577843418
+   ],
+   "hist": [
+    [
+     4000.0,
+     -2.4243684013552422
+    ],
+    [
+     14000.0,
+     -1.0159210577843418
+    ]
+   ]
+  },
+  "L(isometric)|vertical": {
+   "x": null,
+   "bracket": [
+    3.0,
+    18.0
+   ],
+   "f": [
+    -2.0689184658943343,
+    -3.0305194041978742
+   ],
+   "hist": [
+    [
+     3.0,
+     -2.0689184658943343
+    ],
+    [
+     18.0,
+     -3.0305194041978742
+    ]
+   ]
+  },
+  "P_spec|best": {
+   "x": 121.42578125,
+   "bracket": [
+    121.09375,
+    121.7578125
+   ],
+   "hist": [
+    [
+     60.0,
+     -0.8302171840917868
+    ],
+    [
+     400.0,
+     2.211292750709936
+    ],
+    [
+     230.0,
+     0.6267300735136759
+    ],
+    [
+     145.0,
+     0.05238941408478219
+    ],
+    [
+     102.5,
+     -0.15754376382720484
+    ],
+    [
+     123.75,
+     0.030925268144128187
+    ],
+    [
+     113.125,
+     -0.06671522043499314
+    ],
+    [
+     118.4375,
+     -0.01103191309979426
+    ],
+    [
+     121.09375,
+     -0.030541521563962226
+    ],
+    [
+     122.421875,
+     0.01597437171034244
+    ],
+    [
+     121.7578125,
+     0.017945793240985025
+    ]
+   ]
+  },
+  "k_swim|best": {
+   "x": 1.5632812499999997,
+   "bracket": [
+    1.5609374999999999,
+    1.5656249999999998
+   ],
+   "hist": [
+    [
+     0.6,
+     0.1815880263199966
+    ],
+    [
+     3.0,
+     -0.5816188912523315
+    ],
+    [
+     1.8,
+     -0.11991218234197543
+    ],
+    [
+     1.2,
+     0.01386409062919873
+    ],
+    [
+     1.5,
+     0.019695687920489757
+    ],
+    [
+     1.65,
+     -0.04029937728457106
+    ],
+    [
+     1.575,
+     -0.0037361456007499183
+    ],
+    [
+     1.5375,
+     0.00904242448035339
+    ],
+    [
+     1.55625,
+     0.003321337096200472
+    ],
+    [
+     1.5656249999999998,
+     -5.122964531562024e-05
+    ],
+    [
+     1.5609374999999999,
+     0.0017211343926175349
+    ]
+   ]
+  },
+  "mass|best": {
+   "x": null,
+   "bracket": [
+    4000.0,
+    14000.0
+   ],
+   "f": [
+    -0.5055014922213797,
+    -0.44474486513754413
+   ],
+   "hist": [
+    [
+     4000.0,
+     -0.5055014922213797
+    ],
+    [
+     14000.0,
+     -0.44474486513754413
+    ]
+   ]
+  },
+  "L(isometric)|best": {
+   "x": null,
+   "bracket": [
+    3.0,
+    18.0
+   ],
+   "f": [
+    -0.6419764187442344,
+    -0.0744484929283013
+   ],
+   "hist": [
+    [
+     3.0,
+     -0.6419764187442344
+    ],
+    [
+     18.0,
+     -0.0744484929283013
+    ]
+   ]
+  },
+  "runup|best": {
+   "x": 72.529296875,
+   "bracket": [
+    72.34375,
+    72.71484375
+   ],
+   "hist": [
+    [
+     10.0,
+     -0.5078825131394556
+    ],
+    [
+     200.0,
+     0.03007654579814502
+    ],
+    [
+     105.0,
+     0.026058063529151326
+    ],
+    [
+     57.5,
+     -0.06768495390479332
+    ],
+    [
+     81.25,
+     0.02148158846652623
+    ],
+    [
+     69.375,
+     -0.032616360818305795
+    ],
+    [
+     75.3125,
+     0.00701950979021318
+    ],
+    [
+     72.34375,
+     -0.001010062026957137
+    ],
+    [
+     73.828125,
+     0.0027069904869981565
+    ],
+    [
+     73.0859375,
+     0.0009807816558885796
+    ],
+    [
+     72.71484375,
+     5.940463107723115e-05
+    ]
+   ]
+  }
+ }
+}
