@@ -9,3 +9,4 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
       - run: cd src && python smoke_test.py
+      - run: cd v3/src && python smoke_test3.py

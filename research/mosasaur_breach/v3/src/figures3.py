@@ -16,7 +16,33 @@ def reopt(name):
         return np.nan, np.nan
 
 
+def froude_plot():
+    """re-draw the Froude figure from data/froude3.json (grouped families, readable limits)."""
+    d = load("froude3.json")
+    fig, axs = plt.subplots(1, 2, figsize=(16, 6.5))
+    a = axs[0]
+    fam = {"форма": "C0", "ρ=": "C1", "лёгкие": "C2", "смещение": "C3", "гибкость": "C4", "плавник": "C5", "L=": "C6", "угол": "C7"}
+    for key, c in fam.items():
+        rows = [r for r in d["passive"] if r.get("Fr") and r["name"].startswith(key)]
+        a.scatter([r["Fr_theory"] for r in rows], [r["Fr"] for r in rows], c=c, s=30, label=key.rstrip("=:"))
+    nd = [r for r in d["passive_nodrag"] if r.get("Fr")]
+    a.scatter([r["Fr_theory"] for r in nd], [r["Fr"] for r in nd], c="k", marker="s", s=50, label="без сопротивления")
+    for r in nd + [r for r in d["passive"] if r["name"].startswith("форма") or r["name"].startswith("L=")]:
+        if r.get("Fr"): a.annotate(r["name"].replace("форма: ", "").replace("без сопротивления: ", "∅ "), (r["Fr_theory"], r["Fr"]), fontsize=7)
+    lim = [0.98, 1.32]; a.plot(lim, lim, "k--", lw=.8); a.set_xlim(lim); a.set_ylim(lim)
+    a.set_xlabel("теория Fr* = √(2(1 + c/L − ξ_B/σ))"); a.set_ylabel("Fr* модели (пассивный вертикальный выход)")
+    a.legend(fontsize=7); a.set_title("Порог полного выхода: семейство кривых, а не константа")
+    a = axs[1]
+    for L in sorted(set(r["L"] for r in d["active"])):
+        rows = [r for r in d["active"] if r["L"] == L]
+        a.plot([r["Pi"] for r in rows], [r["Fr_exit"] for r in rows], "o-", label="L=%g м" % L)
+    a.set_xlabel("Π_P = P / (M g √(gL))"); a.set_ylabel("Fr выхода"); a.legend(); a.grid(alpha=.3)
+    a.set_title("активный вертикальный разгон: подобие по Π_P (±5 %)")
+    fig.tight_layout(); fig.savefig(os.path.join(FIG, "v3_froude.png"), dpi=110); plt.close(fig)
+
+
 if __name__ == "__main__":
+    froude_plot()
     kc = load("validation3.json")["calibration"]["k_W_set1"]
     L = dict(BASE2, lungs=True, contour=True, roll_model=True)
     rows = []
