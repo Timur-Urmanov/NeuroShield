@@ -12,6 +12,7 @@ SCEN = [
     ("base_vertical_flex", "Базовый мозазавр, вертикаль (гибкое тело)", BASE, dict(gam1=90)),
     ("base_best_flex", "Базовый, 40° + ласты после выхода головы", BASE, dict(gam1=40, flip_after_exit=1, gam_post=0)),
     ("base_45_rigid_vs_flex", None, None, None),
+    ("optimum_flex_vs_rigid", None, None, None),
     ("optimistic_vertical", "Оптимистичный сценарий, вертикаль", OPT, dict(gam1=90)),
 ]
 
@@ -70,13 +71,27 @@ def render(name, title, runs, fps=25, tspan=4.5):
 
 
 if __name__ == "__main__":
+    only = sys.argv[1:]
     for name, title, akw, ctrl in SCEN:
+        if only and name not in only:
+            continue
         if name == "base_45_rigid_vs_flex":
             runs = []
             for lab, kw in [("жёсткое тело", dict(BASE, NL=1)), ("гибкое тело (8 звеньев)", BASE)]:
                 an = animal(**kw); r = simulate(an, dict(gam1=45), runup=80.0, dt=2.5e-4, rec_every=40)
                 runs.append((lab, an, r))
             render(name, "45°: жёсткое vs гибкое тело (базовый сценарий)", runs)
+            continue
+        if name == "optimum_flex_vs_rigid":
+            import json
+            from common import DAT
+            opt = {k: float(v) for k, v in json.load(open(os.path.join(DAT, "strategies.json")))["optimum_flex"]["ctrl"].items()}
+            runs = []
+            cl = []
+            for lab, kw in [("жёсткое", dict(BASE, NL=1)), ("гибкое", BASE)]:
+                an = animal(**kw); r = simulate(an, opt, runup=80.0, dt=2.5e-4, rec_every=40)
+                runs.append((lab, an, r)); cl.append(f"{lab} {r['max_clear']:+.2f} м")
+            render(name, "Оптимум DE (41°, подъём носа ластами, прогиб); макс. зазор: " + ", ".join(cl), runs)
             continue
         an = animal(**akw); r = simulate(an, ctrl, runup=80.0, dt=2.5e-4, rec_every=40)
         render(name, title + f"  →  {REGIMES[classify(r, an.L)]}", [(title.split(',')[0], an, r)])
