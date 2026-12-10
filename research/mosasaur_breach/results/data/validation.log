@@ -5,3 +5,5 @@ basking shark    v_exit_max=8.10 m/s  regime=2 clear=-0.74  obs={'depth': 28.0, 
 white shark      v_exit_max=7.07 m/s  regime=2 clear=-0.12  obs={'depth': 20.0, 'angle': 70.0, 'v_obs_mean': 4.8, 'v_obs_sd': None, 'v_obs_max': 6.5, 'set': 'validation'}
 spotted dolphin  v_exit_max=5.67 m/s  regime=1 clear=-1.00  obs={'depth': None, 'angle': 45.0, 'v_obs_mean': 8.2, 'v_obs_sd': None, 'v_obs_max': None, 'set': 'validation'}
 mosasaur         v_exit_max=8.20 m/s  regime=1 clear=-1.90  obs=None
+humpback scan done
+basking shark scan done
