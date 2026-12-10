@@ -31,9 +31,10 @@ def render(name, title, runs, fps=25, tspan=4.5):
         data.append((lab, an, D, te, r))
     t0 = min(d[3] for d in data) - 1.0
     ts = np.arange(t0, t0 + tspan, 1.0 / fps)
-    allp = np.concatenate([d[2]["pts"].reshape(-1, 2) for d in data])
-    xc = np.median(allp[:, 0][np.abs(allp[:, 1]) < 15])
-    ax.set_xlim(xc - 14, xc + 22); ax.set_ylim(-12, 14)
+    lab0, an0, D0, te0, _ = data[0]
+    j0 = np.searchsorted(D0["t"], te0)
+    xc = D0["pts"][j0, 0, 0]                        # snout x at head exit
+    ax.set_xlim(xc - 16, xc + 22); ax.set_ylim(-14, 16)
     ax.axhspan(-30, 0, color="#3a7bd5", alpha=0.18); ax.axhline(0, color="#1f4e99", lw=1.5)
     cols = ["#222222", "#c0392b", "#27ae60"]
     lines = []
@@ -43,7 +44,7 @@ def render(name, title, runs, fps=25, tspan=4.5):
         tr, = ax.plot([], [], ":", lw=1, color=cols[k])
         lines.append((ln, jt, tr))
     txt = ax.text(0.01, 0.97, "", transform=ax.transAxes, va="top", fontsize=9, family="monospace")
-    ax.set_title(title or name, fontsize=11); ax.legend(loc="upper right", fontsize=8)
+    ax.set_title(title or name, fontsize=11); ax.legend(loc="lower left", fontsize=8)
     ax.set_xlabel("x, м"); ax.set_ylabel("z, м")
 
     def upd(i):
