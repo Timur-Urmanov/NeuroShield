@@ -1,9 +1,47 @@
-# Мог ли *Mosasaurus hoffmannii* выпрыгнуть из воды? Исследование v2
+# Мог ли *Mosasaurus hoffmannii* выпрыгнуть из воды?
+
+[![smoke-test](../../actions/workflows/smoke.yml/badge.svg)](../../actions/workflows/smoke.yml)
+
+> **English summary.** A physics study of whether a 13 m, 8 t *Mosasaurus hoffmannii* could fully breach.
+> Planar multibody (flexible) body model with strip-theory added mass, an energy-consistent treatment of the
+> free-surface crossing, and a caudal-fin thrust table from a 2D unsteady vortex method. Includes verification,
+> optimal control, scaling (3–18 m), phase diagrams, calibration and validation against cetacean and shark
+> breaching data, and Monte Carlo uncertainty analysis.
+> **Result:** a vertical (whale-style) breach is out of reach for plausible parameters (needs ≥ 163 W/kg muscle;
+> universal criterion Fr_t ≳ 1.37). A full breach is marginally possible (+1.3 m) with a ~40° run-up and a fore-flipper
+> nose-up manoeuvre at ≥ 120 W/kg (vertical body flexion adds margin but is not strictly required). Clearance/L of all sizes collapses on the exit Froude
+> number with threshold Fr ≈ 1.03. Full report in Russian below; model details in `ASSUMPTIONS.md`.
+
+## Быстрый старт
+
+```bash
+pip install -r requirements.txt      # numpy, scipy, matplotlib, numba (+ ffmpeg для анимаций)
+make test                            # смоук-тест, ~10 с после компиляции numba
+./run_all.sh                         # полное воспроизведение, ~2 ч на 4 ядрах
+./run_all.sh figures                 # только графики из готовых данных в results/data
+```
+
+Этапы `run_all.sh`: `verify`, `strategies`, `studies`, `figures`, `anim` (по умолчанию все по порядку).
+Все численные результаты уже лежат в `results/`, поэтому графики можно перестроить без пересчёта.
+
+## Структура
+
+```
+README.md          отчёт (этот файл)
+ASSUMPTIONS.md     модель, допущения, ограничения, журнал исправлений
+LITERATURE.md      литературные данные для калибровки и проверки
+baseline_v1/       исходная модель v1 (жёсткий стержень) и её результаты, без изменений;
+                   fin_table.json — таблица тяги плавника, используется и в v2
+src/               код v2 (см. таблицу в ASSUMPTIONS.md), smoke_test.py — быстрые проверки
+results/data/      JSON с результатами и логи прогонов
+results/figs/      графики (v1_*, v2_* — верификация; f3–f10 — результаты)
+results/anim/      анимации mp4
+run_all.sh, Makefile, requirements.txt, LICENSE
+```
+
+## Постановка
 
 Исходная модель (жёсткий стержень, версия v1) и её результаты сохранены **без изменений** в `baseline_v1/`.
-Полное описание модели, допущений и ограничений находится в [`ASSUMPTIONS.md`](ASSUMPTIONS.md),
-литературные данные — в [`LITERATURE.md`](LITERATURE.md). Графики лежат в `results/figs/`, анимации в `results/anim/`,
-численные результаты (JSON и логи) в `results/data/`, код в `src/`.
 
 Критерий успеха везде строгий. **Полный отрыв** означает, что в какой-то момент *самая нижняя точка тела*
 (с учётом полутолщины, плавника и изгиба) находится выше невозмущённой поверхности. Зазор — это высота этой точки.
@@ -278,13 +316,10 @@
 
 ## Воспроизведение
 
-```
-pip install numpy scipy matplotlib numba
-cd src
-python3 verify_dvm.py && python3 verify_body.py
-python3 strategies.py && python3 robust_opt.py && python3 explore_extra.py
-python3 validation.py && python3 scaling.py && python3 density_fine.py
-python3 phase.py && python3 uncertainty.py
-python3 figures.py && python3 animate.py
-```
-Полный прогон занимает ~2 ч на 4 ядрах. Случайные элементы используют фиксированные зёрна (DE: seed = 1, Монте-Карло: seed = 42).
+См. «Быстрый старт» выше; полный порядок этапов — в `run_all.sh`.
+Случайные элементы используют фиксированные зёрна (DE: seed = 1, Монте-Карло: seed = 42).
+Числа в отчёте получены на Python 3.13, numpy 2.5, scipy 1.18, numba 0.68.
+
+## Лицензия
+
+Код — MIT (`LICENSE`). Укажите в `LICENSE` владельца авторских прав перед публикацией.

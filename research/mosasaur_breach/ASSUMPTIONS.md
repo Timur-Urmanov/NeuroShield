@@ -16,7 +16,7 @@
 | `src/figures.py`, `src/animate.py` | Все графики и анимации |
 
 Воспроизведение: `pip install numpy scipy matplotlib numba`, затем в `src/`:
-`python3 verify_dvm.py; python3 verify_body.py; python3 strategies.py; python3 validation.py; python3 scaling.py; python3 phase.py; python3 uncertainty.py; python3 figures.py; python3 animate.py`
+`./run_all.sh` из корня пакета (порядок этапов см. в скрипте); быстрые проверки — `make test` (`src/smoke_test.py`)
 (≈1.5–2 ч на 4 ядрах). Таблица тяги плавника берётся из `baseline_v1/fin_table.json` (тот же вихревой метод).
 
 ## Механика тела (flex.py)
