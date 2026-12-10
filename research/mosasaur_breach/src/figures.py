@@ -226,7 +226,7 @@ def fig_scaling():
 
 def fig_validation():
     V = J("validation.json")
-    fig, ax = plt.subplots(1, 2, figsize=(14, 5))
+    fig, ax = plt.subplots(1, 3, figsize=(21, 5.2))
     names = list(V["max_effort"])
     for i, n in enumerate(names):
         r = V["max_effort"][n]
@@ -250,27 +250,41 @@ def fig_validation():
     ax[1].axhline(0, color="k", lw=.6); ax[1].set_xlabel("Fr выхода"); ax[1].set_ylabel("зазор / L")
     ax[1].set_title(f"Порог полного выхода. Горбачи: доля полных прыжков\nмодель {100*V['humpback_full_fraction_pred']:.0f}% vs наблюд. {100*V['humpback_full_fraction_obs']:.0f}%")
     ax[1].legend(fontsize=6)
+    for ang in sorted(set(r["angle"] for r in V["scan"]["humpback"])):
+        rr = sorted([r for r in V["scan"]["humpback"] if r["angle"] == ang], key=lambda r: r["v_head_exit"])
+        ax[2].plot([r["v_head_exit"] for r in rr], [r["max_frac_out"] for r in rr], "o-", ms=3, label=f"горбач {ang:.0f}°")
+    ax[2].axvspan(6.1 - 1.8, 6.1 + 1.8, color="#bbb", alpha=.35, label="наблюдаемая скорость (среднее ± sd)")
+    ax[2].axhline(0.4, color="k", ls="--", lw=.8, label="40% тела над водой")
+    ax[2].axhline(1.0, color="k", lw=.6)
+    ax[2].set_xlabel("скорость выхода головы, м/с"); ax[2].set_ylabel("макс. доля длины тела над водой")
+    ax[2].set_title("Горбач: какая доля тела выходит из воды", fontsize=10); ax[2].legend(fontsize=7)
     save(fig, "f9_validation.png")
 
 
 def fig_uncertainty():
     U = J("uncertainty.json")
-    P = J("phase.json")
-    fig, ax = plt.subplots(1, 2, figsize=(15, 5))
-    rows = [r for r in U["best"] if "max_clear" in r]
+    fig, ax = plt.subplots(1, 2, figsize=(16, 5.5))
     keys = list(U["priors"])
-    X = np.array([[r["params"][k] for k in keys] for r in rows]); y = np.array([r["max_clear"] for r in rows])
     from scipy.stats import spearmanr
-    rho = [spearmanr(X[:, i], y)[0] for i in range(len(keys))]
-    o = np.argsort(np.abs(rho))
-    ax[0].barh(np.array(keys)[o], np.array(rho)[o], color=["#c0392b" if v > 0 else "#2c3e50" for v in np.array(rho)[o]])
-    pf = np.mean(y > 0); pv = np.mean([r["max_clear"] > 0 for r in U["vertical"] if "max_clear" in r])
-    ax[0].set_title(f"Монте-Карло (N={len(rows)}): P(полный отрыв) = {100*pf:.0f}% (40°+ласты), {100*pv:.0f}% (вертикаль)\n"
-                    "ранговая корреляция параметра с зазором (Спирмен)", fontsize=9)
-    ax[1].hist(y, bins=30, color="#7f8c8d", alpha=.8, label="40°+ласты")
-    yv = np.array([r["max_clear"] for r in U["vertical"] if "max_clear" in r])
-    ax[1].hist(yv, bins=30, color="#2c3e50", alpha=.5, label="вертикаль")
-    ax[1].axvline(0, color="k"); ax[1].set_xlabel("макс. зазор, м"); ax[1].legend()
+    labs = {"vertical": "вертикаль", "best": "40°+ласты", "optimum": "оптимум DE"}
+    cols = {"vertical": "#2c3e50", "best": "#7f8c8d", "optimum": "#c0392b"}
+    pf = {}
+    W = 0.27
+    for n, st in enumerate(["vertical", "best", "optimum"]):
+        rows = [r for r in U[st] if "max_clear" in r and np.isfinite(r["max_clear"])]
+        X = np.array([[r["params"][k] for k in keys] for r in rows]); y = np.array([r["max_clear"] for r in rows])
+        rho = np.array([spearmanr(X[:, i], y)[0] for i in range(len(keys))])
+        if n == 0: order = np.argsort(np.abs(rho))
+        ax[0].barh(np.arange(len(keys)) + (n - 1) * W, rho[order], W, color=cols[st], label=labs[st])
+        pf[st] = np.mean(y > 0)
+        ax[1].hist(y, bins=np.linspace(-9, 9, 55), color=cols[st], alpha=.5,
+                   label=f"{labs[st]}: P(полный отрыв) = {100*pf[st]:.0f}%  (N={len(y)})")
+    ax[0].set_yticks(range(len(keys))); ax[0].set_yticklabels(np.array(keys)[order])
+    ax[0].axvline(0, color="k", lw=.6); ax[0].legend(fontsize=8)
+    ax[0].set_xlabel("ранговая корреляция Спирмена параметра с макс. зазором")
+    ax[0].set_title("Чувствительность (Монте-Карло по 12 априорным распределениям)", fontsize=10)
+    ax[1].axvline(0, color="k"); ax[1].set_xlabel("макс. зазор, м"); ax[1].set_ylabel("число выборок"); ax[1].legend(fontsize=8)
+    ax[1].set_title("Распределение результата по неопределённости параметров", fontsize=10)
     save(fig, "f10_uncertainty.png")
 
 

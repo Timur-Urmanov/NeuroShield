@@ -1,5 +1,1 @@
-Traceback (most recent call last):
-  File "/home/user/NeuroShield/research/mosasaur_breach/src/scaling.py", line 35, in <module>
-    OUT["A"] = [dict(**m, **r) for m, r in zip(meta, res)]
-                ~~~~^^^^^^^^^^
-TypeError: dict() got multiple values for keyword argument 'M'
+A done 24.11409330368042
