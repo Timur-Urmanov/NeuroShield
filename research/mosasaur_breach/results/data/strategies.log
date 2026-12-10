@@ -1,0 +1,10 @@
+[flex] vertical                               n=  1 best clear=-1.17 m frac=0.915 ctrl={'gam1': 90}
+[flex] constant angle                         n= 14 best clear=-0.16 m frac=0.862 ctrl={'gam1': 30}
+[flex] steep then turn                        n= 32 best clear=-1.03 m frac=0.899 ctrl={'gam1': 75, 'gam2': 35, 'd_switch': 1}
+[flex] flippers after head exit               n= 35 best clear=+0.02 m frac=1.000 ctrl={'gam1': 40, 'flip_after_exit': 1, 'gam_post': 0}
+[flex] active curvature                       n=192 best clear=-0.09 m frac=0.983 ctrl={'gam1': 35, 'curv_amp': 1, 'curv_mode': 0, 'curv_t0': 0}
+[flex] no flippers, body steering             n=  4 best clear=-0.20 m frac=0.957 ctrl={'gam1': 35, 'use_flip': 0, 'use_body_steer': 1}
+[rigid] vertical                              n=  1 best clear=-1.17 m frac=0.915 ctrl={'gam1': 90}
+[rigid] constant angle                        n= 14 best clear=-0.44 m frac=0.755 ctrl={'gam1': 35}
+[rigid] steep then turn                       n= 32 best clear=-1.01 m frac=0.875 ctrl={'gam1': 75, 'gam2': 65, 'd_switch': 1}
+[rigid] flippers after head exit              n= 35 best clear=-0.35 m frac=0.749 ctrl={'gam1': 40, 'flip_after_exit': 1, 'gam_post': 0}
