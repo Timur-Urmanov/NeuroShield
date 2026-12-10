@@ -7,3 +7,4 @@ spotted dolphin  v_exit_max=5.67 m/s  regime=1 clear=-1.00  obs={'depth': None, 
 mosasaur         v_exit_max=8.20 m/s  regime=1 clear=-1.90  obs=None
 humpback scan done
 basking shark scan done
+white shark scan done
