@@ -27,6 +27,11 @@ def dimless(akw, r):
     return dict(Fr=Fr, Pi=Pi, Re=Re, Dstar=Dstar, sigma=sigma, mu_a=mu_a, St=St, Fr_t=vt / np.sqrt(G * L))
 
 
+def rigid_if0(akw):
+    """flex = 0 means a rigid body: use the single-link model (zero joint range with stops is numerically degenerate)."""
+    return dict(akw, NL=1, flex=0.5) if akw.get("flex", 1) == 0 else akw
+
+
 def grid(name, axes, make):
     """axes: dict name->values ; make(**point) -> (akw, ctrl, runup, dt)"""
     keys = list(axes)
@@ -70,16 +75,16 @@ if __name__ == "__main__":
     OUT["drag_P"] = grid("k_swim x P_spec (best)", dict(k=[1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0], P=[60, 80, 100, 120, 150, 200, 250, 320]),
         lambda k, P: (dict(BASE, k_swim=k, P_spec=P), BEST, 80.0, DT))
     OUT["flex_P"] = grid("flexibility x P_spec (best + active arch)", dict(flex=[0.0, 0.25, 0.5, 1.0, 1.5, 2.5], P=[100, 120, 140, 160, 200]),
-        lambda flex, P: (dict(BASE, flex=flex, P_spec=P), dict(BEST, curv_amp=1.0, curv_mode=0, curv_t0=0.0), 80.0, DT))
+        lambda flex, P: (rigid_if0(dict(BASE, flex=flex, P_spec=P)), dict(BEST, curv_amp=1.0, curv_mode=0, curv_t0=0.0), 80.0, DT))
     OUT["flex_P_nocurl"] = grid("flexibility x P_spec (best, no arch)", dict(flex=[0.0, 0.25, 0.5, 1.0, 1.5, 2.5], P=[100, 120, 140, 160, 200]),
-        lambda flex, P: (dict(BASE, flex=flex, P_spec=P), BEST, 80.0, DT))
+        lambda flex, P: (rigid_if0(dict(BASE, flex=flex, P_spec=P)), BEST, 80.0, DT))
     json.dump(OUT, open(os.path.join(DAT, "phase.json"), "w"), indent=1, ensure_ascii=False, default=float)
     print("grids", time.time() - t0, flush=True)
 
     # ---------------- critical values around the base case (single parameter, others at base)
     crit = {}
     def clr(akw, ctrl, ru=80.0):
-        return evaluate((akw, ctrl, ru, dict(dt=DT)))["max_clear"]
+        return evaluate((akw, ctrl, ru, dict(dt=DT * min(1.0, akw["L"] / 13.0))))["max_clear"]
     for tag, ctrl in [("vertical", VERT), ("best", BEST)]:
         crit[f"P_spec|{tag}"] = bisect(lambda P: clr(dict(BASE, P_spec=P), ctrl), 60.0, 400.0)
         crit[f"k_swim|{tag}"] = bisect(lambda k: clr(dict(BASE, k_swim=k), ctrl), 0.6, 3.0)
