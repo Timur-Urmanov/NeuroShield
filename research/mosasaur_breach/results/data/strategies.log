@@ -8,3 +8,5 @@
 [rigid] constant angle                        n= 14 best clear=-0.44 m frac=0.755 ctrl={'gam1': 35}
 [rigid] steep then turn                       n= 32 best clear=-1.01 m frac=0.875 ctrl={'gam1': 75, 'gam2': 65, 'd_switch': 1}
 [rigid] flippers after head exit              n= 35 best clear=-0.35 m frac=0.749 ctrl={'gam1': 40, 'flip_after_exit': 1, 'gam_post': 0}
+DE optimum (flex): {'gam1': np.float64(40.89376868611297), 'gam2': np.float64(89.99679467640817), 'd_switch': np.float64(5.9215555712788195), 'curv_amp': np.float64(0.5176840990388718), 'curv_mode': 0, 'curv_t0': np.float64(0.04099462374225982), 'gam_post': np.float64(23.070017567188295), 'flip_after_exit': 1} 1.2891203144543346 0.9999999999999976
+minimum-energy search
