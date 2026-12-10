@@ -137,8 +137,8 @@ def cg_hist(an, D):
 cgh = cg_hist(an, D)
 vcg = np.gradient(cgh, D["t"], axis=0)
 OUT["momentum_space"] = dict(dP_rel=float(np.abs(vcg - vcg[0]).max() / max(np.abs(vcg[0]).max(), 1e-9)))
-# ballistic with everything on
-an = Animal(**BASE2, **ALL)
+# ballistic with everything on (work capacity raised so that the animal does leave the water)
+an = Animal(**dict(BASE2, **dict(ALL, phys=dict(HYPOTHESES["D_endotherm"], k_W=20.0))))
 r = simulate(an, OPT2, runup=80.0, dt=2.5e-4, rec_every=4)
 D = unpack_record(an, r["R"])
 cgh = cg_hist(an, D)
@@ -208,7 +208,7 @@ def jac_eigs(an, state_angle=np.radians(45), v=8.0):
 
 
 eig = {}
-for NL in [6, 8, 12, 16, 24, 32]:
+for NL in [4, 6, 8, 12, 16, 24, 32]:
     an = Animal(**dict(BASE2, NL=NL))
     e = jac_eigs(an)
     # stop stiffness bound: omega^2 ~ k_lim / I_local
@@ -220,7 +220,7 @@ for NL in [6, 8, 12, 16, 24, 32]:
 OUT["eigen"] = {str(k): v for k, v in eig.items()}
 # stable high-NL runs with dt below the stop-contact bound
 hi = {}
-for NL, dt in [(16, 1.25e-4), (24, 2.5e-5), (32, 1.25e-5)]:
+for NL, dt in [(4, 2.5e-4), (6, 2.5e-4), (8, 2.5e-4), (12, 2.5e-4), (16, 1.25e-4), (24, 2.5e-5), (32, 6.25e-6)]:
     an = Animal(**dict(BASE2, NL=NL))
     tt = time.time()
     r = simulate(an, dict(gam1=45), runup=80.0, dt=dt)

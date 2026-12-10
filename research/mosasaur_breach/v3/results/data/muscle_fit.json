@@ -1,0 +1,26 @@
+{
+ "params": {
+  "eps_pp": 0.12492997568665988,
+  "tau40_s": 0.003953125336467435,
+  "Q10_tau": 2.0238946402988334,
+  "Q10_v": 1.7960101843452214,
+  "k_shape": 0.8770314641854217
+ },
+ "fitted": [
+  {
+   "T": 15.0,
+   "P_obs": 20.0,
+   "P_fit": 19.261879358079508,
+   "f_obs": 3.3,
+   "f_fit": 3.6046023011505754
+  },
+  {
+   "T": 42.0,
+   "P_obs": 154.0,
+   "P_fit": 161.96698909868135,
+   "f_obs": 20.1,
+   "f_fit": 18.915357678839417
+  }
+ ],
+ "note": "4 data, 5 parameters with bounds: the fit is NOT unique; the model uses rounded values (k_shape 0.80, Q10_tau 2.0, Q10_v 1.6) with eps_pp 0.20 for large axial muscle (assumption)"
+}
