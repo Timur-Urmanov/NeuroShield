@@ -36,7 +36,7 @@ def grid(name, axes, make):
     res = pmap(jobs)
     rows = []
     for p, j, r in zip(pts, jobs, res):
-        d = dict(**{k: float(v) for k, v in p.items()}, **r)
+        d = {**r, **{k: float(v) for k, v in p.items()}}
         if "error" not in r:
             d.update(dimless(j[0], r))
         rows.append(d)

@@ -202,7 +202,16 @@ def fig_universal():
 
 def fig_scaling():
     S = J("scaling.json")
-    fig, ax = plt.subplots(1, 3, figsize=(18, 5))
+    fig, ax = plt.subplots(1, 4, figsize=(24, 5.2))
+    D = J("density_fine.json")
+    for strat, col in [("45deg", "#2980b9"), ("40deg+flippers", "#c0392b")]:
+        rr = [r for r in D if r["strat"] == strat]
+        ax[3].plot([r["rho"] for r in rr], [r["max_clear"] for r in rr], "o-", ms=3, color=col, label=strat)
+    ax[3].axvline(1030, color="k", ls=":", lw=.8, label="базовый мозазавр (1030)")
+    ax[3].axvline(RHO, color="#2471a3", ls="--", lw=.8, label="морская вода (1025)")
+    ax[3].axhline(0, color="k", lw=.6); ax[3].legend(fontsize=7)
+    ax[3].set_xlabel("плотность тела, кг/м³"); ax[3].set_ylabel("макс. зазор, м")
+    ax[3].set_title("А, детально: крутой склон у нейтральной плавучести", fontsize=10)
     for variant, ls in [("P fixed", "-"), ("P ~ M", "--")]:
         for strat, col in [("vertical", "#2c3e50"), ("45deg", "#2980b9"), ("40deg+flippers", "#c0392b")]:
             rr = sorted([r for r in S["A"] if r["variant"] == variant and r["strat"] == strat], key=lambda r: r["rho"])
